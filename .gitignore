@@ -120,4 +120,5 @@ dmypy.json
 .pyre/
 
 *.jpg
-CW_LDM*/
+CW_LDM/
+data/
